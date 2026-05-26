@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deep Lakshmi Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+<h2>Deep Lakshmi</h2>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#notes">Notes</a></li>
+<li><a href="#products">Products</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<h1>Hi, I'm Deep Lakshmi</h1>
+<p>
+  Crafting modern web applications with clean code and scalable solutions.
+</p>
+</section>
+
+<section id="about" class="card">
+<h2>About Me</h2>
+<p>
+ I am a B.Tech Computer Science student and passionate Full Stack Developer skilled in MERN stack, MySQL, and REST APIs. I specialize in building responsive, scalable, and user-centric web applications with clean and efficient code. Driven by continuous learning and problem-solving, I focus on creating impactful digital solutions that deliver seamless user experiences.
+</p>
+</section>
+
+<section id="projects" class="card">
+<h2>Projects</h2>
+<div class="grid">
+<div>Interactive Quiz App</div>
+<div>Productivity Dashboard</div>
+<div>Portfolio Website</div>
+<div>Spotify UI Clone</div>
+<div>Responsive Sidebar Navigation</div>
+<div>Weather Forecast Application</div>
+<div>Wanderlust – Full Stack Hotel Booking Platform</div>
+</div>
+</section>
+
+<section id="notes" class="card">
+<h2>Notes App</h2>
+<input type="text" id="noteInput" placeholder="Write note...">
+<button onclick="addNote()">Add</button>
+<ul id="notesList"></ul>
+</section>
+
+<section id="products" class="card">
+<h2>Product Listing</h2>
+
+<select id="filter" onchange="renderProducts()">
+<option value="all">All</option>
+<option value="Laptop">Laptop</option>
+<option value="Phone">Phone</option>
+</select>
+
+<select id="sort" onchange="renderProducts()">
+<option value="low">Price Low to High</option>
+<option value="high">Price High to Low</option>
+</select>
+
+<div id="productList" class="grid"></div>
+</section>
+
+<section id="contact" class="card">
+<h2>Contact</h2>
+<p>+91 7260087248</p>
+<p>Email: deeplaxmidubey7@gmail.com</p>
+<p>
+  <a href="https://github.com/Deep-Lakshmi" 
+  target="_blank"
+  rel="noopener noreferrer"
+  >GitHub</a>
+</p>
+<p>
+  <a href="https://www.linkedin.com/in/deep-lakshmi-kumari-50b54128a/" target="_blank"
+  rel="noopener noreferrer"
+  >LinkedIn</a>
+</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
